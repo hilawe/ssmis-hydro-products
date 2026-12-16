@@ -55,7 +55,8 @@ NCEI is ready to receive version 2 products.
 
 ## Principal Investigator
 
-Hilawe Semunegus (NOAA NCEI) is the Principal Investigator for the SSMI(S)
+Hilawe Semunegus (NOAA's Center for Advanced Satellite and Environmental
+Information, CASEI) is the Principal Investigator for the SSMI(S)
 Hydrological Products, responsible for the production, scientific
 stewardship, validation, and modernization of the record. Ralph R. Ferraro
 (University of Maryland ESSIC) is a co-author and the original author of the
